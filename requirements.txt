@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+statsmodels
+lightgbm
+pydantic
+fastapi
+uvicorn
+joblib
